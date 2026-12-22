@@ -1,0 +1,13 @@
+Price = {"apple"; 1.20, banana" :0 .88}
+
+  for item in [ "apple", "ornage"]
+      price = Price.get(item)
+      if Price is None :
+         Print{item}: not found 
+      else:
+          Print(f"{item}: ${price :>2f}")
+
+try:
+    print("total: " +5
+  except TypeError:\
+          print("TypeERROR caught: convert  number with str()") 
